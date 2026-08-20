@@ -1,10 +1,12 @@
+
+
 # mit 6.824
 
 这份readme记录了实现过程中的一些思考和感受
 
 ## lab1 mapreduce
 
-- [mapreduce并行计算框架实现](docs-labs-implement/lab1-mapreduce/implement-mapreduce-framework.md)
+- [mapreduce并行计算框架实现（单机多进程版本）](docs-labs-implement/lab1-mapreduce/implement-mapreduce-framework.md)
 
 ## lab2 raft
 
